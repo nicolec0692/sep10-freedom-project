@@ -137,3 +137,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
   * It would allow people to experiment with different flavors.
 
+* Temperature-Changing Chocolate
+  * A special type of chocolate that changes its texture depending on its temperature.
+  * It could become soft when warm and firm when cold.
+  * People could use it for desserts and cake decorations.
