@@ -141,3 +141,22 @@ Topic: Cooking-How Technology is changing the Way people cook
   * A special type of chocolate that changes its texture depending on its temperature.
   * It could become soft when warm and firm when cold.
   * People could use it for desserts and cake decorations.
+
+* Multi-Temperature Serving Tray
+  * A tray with different sections that can keep food at different temperatures.
+  * One section could keep food warm while another stays at room temperature.
+  * People could adjust each section separately.
+  * It would help keep an entire meal ready to serve.
+
+* Adjustable Sink
+  * A sink that changes its depth depending on what people are washing
+  * People could make it deeper for large pots and smaller for small dishes.
+  * It would have movable sections that can be adjusted by hand or there can be a button arrow and thye cna press on the arrow depending if they want there sink to go deep or higher.
+
+* Texture-Control Oven
+  * An oven that allows people to choose how cripsy or soft different parts of the food should be.
+  * It would have separate heat settings for the top, bottom, and middle of the food.
+  * It would give people more control over how their food turns out.
+
+
+
