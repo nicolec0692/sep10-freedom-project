@@ -154,7 +154,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
 
 * Texture-Control Oven
-  * An oven that allows people to choose how cripsy or soft different parts of the food should be.
+  * An oven that allows people to choose how crispy or soft different parts of the food should be.
   * It would have separate heat settings for the top, bottom, and middle of the food.
   * It would give people more control over how their food turns out.
 
