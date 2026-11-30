@@ -151,7 +151,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 * Adjustable Sink
   * A sink that changes its depth depending on what people are washing
   * People could make it deeper for large pots and smaller for small dishes.
-  * It would have movable sections that can be adjusted by hand or there can be a button arrow and thye cna press on the arrow depending if they want there sink to go deep or higher.
+  * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
 
 * Texture-Control Oven
   * An oven that allows people to choose how cripsy or soft different parts of the food should be.
