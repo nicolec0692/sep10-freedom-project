@@ -6,7 +6,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 * Technology makes cooking easier, helping people discover recipes, measure and keep track of cooking. 
 
 ## Part A: existing technology
-1. Beginner-Friendly Cooking Apps
+&#9675; 1. Beginner-Friendly Cooking Apps
 
 * Kitchen Stories
   * Website: https://www.kitchenstories.com/
@@ -29,7 +29,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Some recipes include videos that demonstrate cooking techniques.
   * The app includes guided cooking with pictures that show users what to do at each step.
 
-2. Recipe Discovery and Meal Planning
+&#9675; 2. Recipe Discovery and Meal Planning
    
 ##### Software
 * My first app that l found was Samsung food.
@@ -46,7 +46,7 @@ Topic: Cooking-How Technology is changing the Way people cook
  
  ![](plan-cook.png)
 
- 3. Advanced Cooking Software
+ &#9675; 3. Advanced Cooking Software
 
 * Crouton – Smart Recipe Organizer
  * Website: https://crouton.app/
@@ -67,7 +67,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 ##### Hardware
 
-1. Smart Oven Technology
+&#9675; 1. Smart Oven Technology
 -
 * 1st hardware I looked into was the KitchenAid Intelligent Cooking Camera Oven
   * Website: https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html
@@ -99,7 +99,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Users can create their own custom cooking cycle through the app.
   * You can still use basic cooking modes like bake, broil and toast without WI-Fi.
 
- 2. Advanced Temperature-Control Appliances
+&#9675; 2. Advanced Temperature-Control Appliances
 
 * DREO ChefMaker Combi Fryer
   * The DREO ChefMaker is a smart countertop cooking appliance.
@@ -113,7 +113,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * It has a digital display for controlling cooking settings.
   * Its glass basket allows users to observe food while it cooks.
 
-3. Multifunctional Cooking Equipment
+ &#9675;3. Multifunctional Cooking Equipment
    
 * Thermomix TM7
   * Website: https://www.thermomix.com/
