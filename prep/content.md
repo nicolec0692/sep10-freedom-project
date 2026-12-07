@@ -6,7 +6,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 * Technology makes cooking easier, helping people discover recipes, measure and keep track of cooking. 
 
 ## Part A: existing technology
-&#9675; 1. Beginner-Friendly Cooking Apps
+&#9675; 1. Beginner-Friendly Cooking Apps 
 
 * Kitchen Stories
   * Website: https://www.kitchenstories.com/
