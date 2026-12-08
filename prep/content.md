@@ -8,8 +8,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 ## Part A: existing technology
 &#9675; 1. Beginner-Friendly Cooking Apps 
 
-* Kitchen Stories
-  * Website: https://www.kitchenstories.com/
+* [Kitchen Stories](https://www.kitchenstories.com/)
   * Provides thousands of cooking and baking recipes.
   * Uses pictures and videos to demonstrate cooking techniques.
   * Gives users step-by-step cooking instructions.
