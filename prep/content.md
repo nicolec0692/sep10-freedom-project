@@ -16,9 +16,8 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Helps people plan meals and create grocery lists.
   * Makes it easier for beginners to learn how to cook.
 
-* SideChef
-  * Website: https://www.sidechef.com/
-  * App download: https://www.sidechef.com/download/
+* [SideChef](https://www.sidechef.com/)
+  * [App download](https://www.sidechef.com/download/)
   * SideChef is a cooking app that helps people learn how to prepare meals through guided recipes and cooking instructions.
   * There are thousands of recipes with step by step directions.
   * You can shop for ingredients in the app.
