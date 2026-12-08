@@ -30,8 +30,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 &#9675; 2. Recipe Discovery and Meal Planning
    
 ##### Software
-* My first app that l found was Samsung food.
-* Website: https://www.samsungfood.com/
+* My first app that l found was [Samsung food](https://www.samsungfood.com/).
   * Provides recipes for any kind of baking, desserts, breakfast, and dinner.
   * Share information about cooking methods, and ingredients.
   * People can search for recipes based on ingredients they already have at home
