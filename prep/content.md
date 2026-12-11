@@ -94,60 +94,57 @@ Topic: Cooking-How Technology is changing the Way people cook
   * It uses a special cooking probe to monitor food temperature.
   * It uses water atomization to help control moisture during cooking.
   * It combines convection heating with temperature sensors.
-  * Its smart cooking system adjusts different cooking stages.
   * It has three cooking modes: Chef Mode, Classic Mode, and Probe Mode.
-  * It connects to a mobile app with guided cooking recipes.
   * The app provides cooking instructions and progress updates.
   * It has a digital display for controlling cooking settings.
-  * Its glass basket allows users to observe food while it cooks.
 
  &#9675;3. Multifunctional Cooking Equipment
    
 * [Thermomix TM7']((https://www.thermomix.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&gad_source=1&gad_campaignid=20732231974&gbraid=0AAAAADJ08k9e4fNHs9XVQsbt_cux5Y0xl&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_OsnnsWR73wuWAoRO2zvblLDIiqteZ0RsSv8DOV55nmzZDftPUZpmBoCjxAQAvD_BwE))
-  * Website: https://www.thermomix.com/
-  * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
-  * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
-  * Uses the Cookidoo platform, which provides access to more than 100,000 recipes.
-  * Has a built-in weighing scale that measures ingredients directly inside the machine.
-  * Uses temperature sensors to help control heat while cooking.
-  * Has a powerful motor that can chop, grind, mix, and knead ingredients.
-  * Includes a steaming attachment called Varoma that allows people to steam vegetables, fish, and other foods.
-  * Allows users to prepare multiple parts of a meal at the same time using its multi-layer cooking system.
-  * Includes special cooking modes such as slow cooking, sous vide, fermentation, and steaming.
-  * Connects to Wi-Fi to access recipes, receive software updates, and improve its cooking features.
+ * Website: https://www.thermomix.com/
+ * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
+ * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
+ * Uses the Cookidoo platform, which provides access to more than 100,000 recipes.
+ * Has a built-in weighing scale that measures ingredients directly inside the machine.
+ * Uses temperature sensors to help control heat while cooking.
+ * Has a powerful motor that can chop, grind, mix, and knead ingredients.
+ * Includes a steaming attachment called Varoma that allows people to steam vegetables, fish, and other foods.
+ * Allows users to prepare multiple parts of a meal at the same time using its multi-layer cooking system.
+ * Includes special cooking modes such as slow cooking, sous vide, fermentation, and steaming.
+ * Connects to Wi-Fi to access recipes, receive software updates, and improve its cooking features.
 
 
 
 ## Part B: possible future technology
 
 * Instant Flavor Powder
-  * A powder that changes the flavor of food when sprinkled on top.
-  * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
-  * It would allow people to experiment with different flavors.
+ * A powder that changes the flavor of food when sprinkled on top.
+ * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
+ * It would allow people to experiment with different flavors.
 
 * Temperature-Changing Chocolate
-  * A special type of chocolate that changes its texture depending on its temperature.
-  * It could become soft when warm and firm when cold.
-  * People could use it for desserts and cake decorations.
+ * A special type of chocolate that changes its texture depending on its temperature.
+ * It could become soft when warm and firm when cold.
+ * People could use it for desserts and cake decorations.
 
 * Multi-Temperature Serving Tray
-  * A tray with different sections that can keep food at different temperatures.
-  * One section could keep food warm while another stays at room temperature.
-  * People could adjust each section separately.
-  * It would help keep an entire meal ready to serve.
+ * A tray with different sections that can keep food at different temperatures.
+ * One section could keep food warm while another stays at room temperature.
+ * People could adjust each section separately.
+ * It would help keep an entire meal ready to serve.
 
 <img width="1080" height="1080" alt="sLPAkjcNXjwt8j0hMk0nYeec5C6KQCXSBL1Fyu6FtYn0r5F_BQGsvvm5lPlK0M454MNV8y-n-MWJaHQ5tWhlhTb65T-ba7kYT9Etd62GD-6vIVOcXaRwH5yVYvAP4ToyYCkwiGmCXUYzDHqnNfJ3-A1S1mtJSuLvusgWEgK0nvvbsghD7MCplp5_maKKE5Dy" src="https://github.com/user-attachments/assets/34ac48ac-4e35-4999-917b-ff6246c3b159" />
 
 
 * Adjustable Sink
-  * A sink that changes its depth depending on what people are washing
-  * People could make it deeper for large pots and smaller for small dishes.
-  * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
+ * A sink that changes its depth depending on what people are washing
+ * People could make it deeper for large pots and smaller for small dishes.
+ * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
 
 * Texture-Control Oven
-  * An oven that allows people to choose how crispy or soft different parts of the food should be.
-  * It would have separate heat settings for the top, bottom, and middle of the food.
-  * It would give people more control over how their food turns out.
+ * An oven that allows people to choose how crispy or soft different parts of the food should be.
+ * It would have separate heat settings for the top, bottom, and middle of the food.
+ * It would give people more control over how their food turns out.
 
 <img width="2160" height="2160" alt="AFtkLUh_ezXe0TcOAng37HVoaDhkMNmD9hO4Qm1hjl6UD29fz2p5YHBGcF-cFpnMKpjUsTh0EYlGVJ6LXkIx_Aae2aywIgZ8ZqXH4Fz176144TrpR7w-CFjyRRggUsgrCF4-ZF-pNqkRolNXJ8KN8dQOdb-ur8x0jsQ5kfoLCtpMYMinYrFoBEl4BdEuOSOx" src="https://github.com/user-attachments/assets/5d2156cd-cfaf-484b-be81-6afd8f8bdd55" />
 
