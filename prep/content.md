@@ -118,20 +118,23 @@ Topic: Cooking-How Technology is changing the Way people cook
 ## Part B: possible future technology
 
 * Instant Flavor Powder
-  * A powder that changes the flavor of food when sprinkled on top.
-   * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
+ * A powder that changes the flavor of food when sprinkled on top.
+ * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
  * It would allow people to experiment with different flavors.
+
 
 * Temperature-Changing Chocolate
  * A special type of chocolate that changes its texture depending on its temperature.
  * It could become soft when warm and firm when cold.
  * People could use it for desserts and cake decorations.
 
+
 * Multi-Temperature Serving Tray
  * A tray with different sections that can keep food at different temperatures.
  * One section could keep food warm while another stays at room temperature.
  * People could adjust each section separately.
  * It would help keep an entire meal ready to serve.
+   
 
 <img width="1080" height="1080" alt="sLPAkjcNXjwt8j0hMk0nYeec5C6KQCXSBL1Fyu6FtYn0r5F_BQGsvvm5lPlK0M454MNV8y-n-MWJaHQ5tWhlhTb65T-ba7kYT9Etd62GD-6vIVOcXaRwH5yVYvAP4ToyYCkwiGmCXUYzDHqnNfJ3-A1S1mtJSuLvusgWEgK0nvvbsghD7MCplp5_maKKE5Dy" src="https://github.com/user-attachments/assets/34ac48ac-4e35-4999-917b-ff6246c3b159" />
 
@@ -140,6 +143,7 @@ Topic: Cooking-How Technology is changing the Way people cook
  * A sink that changes its depth depending on what people are washing
  * People could make it deeper for large pots and smaller for small dishes.
  * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
+
 
 * Texture-Control Oven
  * An oven that allows people to choose how crispy or soft different parts of the food should be.
