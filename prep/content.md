@@ -81,11 +81,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * It can automatically change cooking temperatures.
   * It can help people save time because they do not have to stress out about the cooking temperature and doing it themselves.
   * It connects to the internet using Wi-Fi
-  * You can use it in a mobile app on IOS and Android.
-  * Its built-in scanners can scan more than 1,000 name-brand grocery products.
   * After scanning a supported grocery barcode, the oven displays the cooking time.
-  * Users can create their own custom cooking cycle through the app.
-  * You can still use basic cooking modes like bake, broil and toast without WI-Fi.
 
 &#9675; 2. Advanced Temperature-Control Appliances
 
@@ -105,12 +101,9 @@ Topic: Cooking-How Technology is changing the Way people cook
  * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
  * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
  * Uses the Cookidoo platform, which provides access to more than 100,000 recipes.
- * Has a built-in weighing scale that measures ingredients directly inside the machine.
  * Uses temperature sensors to help control heat while cooking.
  * Has a powerful motor that can chop, grind, mix, and knead ingredients.
- * Includes a steaming attachment called Varoma that allows people to steam vegetables, fish, and other foods.
  * Allows users to prepare multiple parts of a meal at the same time using its multi-layer cooking system.
- * Includes special cooking modes such as slow cooking, sous vide, fermentation, and steaming.
  * Connects to Wi-Fi to access recipes, receive software updates, and improve its cooking features.
 
 
