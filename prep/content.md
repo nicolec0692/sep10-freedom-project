@@ -1,3 +1,4 @@
+<img width="2160" height="2160" alt="AFtkLUh_ezXe0TcOAng37HVoaDhkMNmD9hO4Qm1hjl6UD29fz2p5YHBGcF-cFpnMKpjUsTh0EYlGVJ6LXkIx_Aae2aywIgZ8ZqXH4Fz176144TrpR7w-CFjyRRggUsgrCF4-ZF-pNqkRolNXJ8KN8dQOdb-ur8x0jsQ5kfoLCtpMYMinYrFoBEl4BdEuOSOx" src="https://github.com/user-attachments/assets/3f68e3d3-106f-4927-837e-81d00b0ea028" />
 # Content
 Topic: Cooking-How Technology is changing the Way people cook 
 
@@ -154,6 +155,8 @@ Topic: Cooking-How Technology is changing the Way people cook
   * An oven that allows people to choose how crispy or soft different parts of the food should be.
   * It would have separate heat settings for the top, bottom, and middle of the food.
   * It would give people more control over how their food turns out.
+
+<img width="2160" height="2160" alt="AFtkLUh_ezXe0TcOAng37HVoaDhkMNmD9hO4Qm1hjl6UD29fz2p5YHBGcF-cFpnMKpjUsTh0EYlGVJ6LXkIx_Aae2aywIgZ8ZqXH4Fz176144TrpR7w-CFjyRRggUsgrCF4-ZF-pNqkRolNXJ8KN8dQOdb-ur8x0jsQ5kfoLCtpMYMinYrFoBEl4BdEuOSOx" src="https://github.com/user-attachments/assets/5d2156cd-cfaf-484b-be81-6afd8f8bdd55" />
 
 
 
