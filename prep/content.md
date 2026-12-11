@@ -8,7 +8,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 ## Part A: existing technology
 &#9675; 1. Beginner-Friendly Cooking Apps 
 
-* [Kitchen Stories](https://www.kitchenstories.com/)
+##### [Kitchen Stories](https://www.kitchenstories.com/)
   * Provides thousands of cooking and baking recipes.
   * Uses pictures and videos to demonstrate cooking techniques.
   * Gives users step-by-step cooking instructions.
@@ -16,7 +16,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Helps people plan meals and create grocery lists.
   * Makes it easier for beginners to learn how to cook.
  
-* [SideChef](https://www.sidechef.com/)
+##### [SideChef](https://www.sidechef.com/)
  * [App download](https://www.sidechef.com/download/)
  * SideChef is a cooking app that helps people learn how to prepare meals through guided recipes and cooking instructions.
  * Helps people learn to prepare meals through guided recipes
@@ -43,7 +43,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
  &#9675; 3. Advanced Cooking Software
 
-* Crouton – [Smart Recipe Organizer](https://crouton.app/)
+##### Crouton – [Smart Recipe Organizer](https://crouton.app/)
  * Crouton is a digital cooking application that organizes recipes.
  * It can import recipes from websites.
  * It uses AI and image recognition technology to scan recipes from cookbook photographs.
@@ -61,7 +61,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 &#9675; 1. Smart Oven Technology
 -
-* 1st hardware I looked into was the [KitchenAid Intelligent Cooking Camera Oven](https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html)
+##### 1st hardware I looked into was the [KitchenAid Intelligent Cooking Camera Oven](https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html)
  * This smart oven can recognize certain foods placed in the oven like cookies, chicken, pizza etc.
  * People can choose how they want certain foods cooked, such as softer or crispier.
  * The oven has a touchscreen display that allows users to select cooking settings and check the cooking progress.
@@ -73,7 +73,7 @@ Topic: Cooking-How Technology is changing the Way people cook
  * its camera features work with a 4.5-inch LCD touchscreen display.
   
  
-* [Tovala Smart Oven](https://www.tovala.com/smart-ovens)
+##### [Tovala Smart Oven](https://www.tovala.com/smart-ovens)
   * $299 but right now it is $69 for the Smart oven
   * $The Smart Oven Pro cost $349 but right now it is $119
   * The Tovala Smart Oven is a smart countertop oven that uses technology to make cooking easier and more convenient.
@@ -89,7 +89,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 &#9675; 2. Advanced Temperature-Control Appliances
 
-*[DREO ChefMaker Combi Fryer](https://www.dreo.com/products/dreo-chefmaker-combi-fryer?srsltid=AY6E960DiUbcLkU5CgyKnjIEjV9G-Hc6zufnmFB7z864C1fWQeiwnPU2)
+##### [DREO ChefMaker Combi Fryer](https://www.dreo.com/products/dreo-chefmaker-combi-fryer?srsltid=AY6E960DiUbcLkU5CgyKnjIEjV9G-Hc6zufnmFB7z864C1fWQeiwnPU2)
   * The DREO ChefMaker is a smart countertop cooking appliance.
   * It uses a special cooking probe to monitor food temperature.
   * It uses water atomization to help control moisture during cooking.
@@ -100,7 +100,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
  &#9675;3. Multifunctional Cooking Equipment
    
-* [Thermomix TM7']((https://www.thermomix.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&gad_source=1&gad_campaignid=20732231974&gbraid=0AAAAADJ08k9e4fNHs9XVQsbt_cux5Y0xl&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_OsnnsWR73wuWAoRO2zvblLDIiqteZ0RsSv8DOV55nmzZDftPUZpmBoCjxAQAvD_BwE))
+##### [Thermomix TM7']((https://www.thermomix.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&gad_source=1&gad_campaignid=20732231974&gbraid=0AAAAADJ08k9e4fNHs9XVQsbt_cux5Y0xl&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_OsnnsWR73wuWAoRO2zvblLDIiqteZ0RsSv8DOV55nmzZDftPUZpmBoCjxAQAvD_BwE))
  * Website: https://www.thermomix.com/
  * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
  * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
@@ -117,19 +117,19 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 ## Part B: possible future technology
 
-* Instant Flavor Powder
+##### Instant Flavor Powder
  * A powder that changes the flavor of food when sprinkled on top.
  * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
  * It would allow people to experiment with different flavors.
 
 
-* Temperature-Changing Chocolate
+#####  Temperature-Changing Chocolate
  * A special type of chocolate that changes its texture depending on its temperature.
  * It could become soft when warm and firm when cold.
  * People could use it for desserts and cake decorations.
 
 
-* Multi-Temperature Serving Tray
+##### Multi-Temperature Serving Tray
  * A tray with different sections that can keep food at different temperatures.
  * One section could keep food warm while another stays at room temperature.
  * People could adjust each section separately.
@@ -139,13 +139,13 @@ Topic: Cooking-How Technology is changing the Way people cook
 <img width="1080" height="1080" alt="sLPAkjcNXjwt8j0hMk0nYeec5C6KQCXSBL1Fyu6FtYn0r5F_BQGsvvm5lPlK0M454MNV8y-n-MWJaHQ5tWhlhTb65T-ba7kYT9Etd62GD-6vIVOcXaRwH5yVYvAP4ToyYCkwiGmCXUYzDHqnNfJ3-A1S1mtJSuLvusgWEgK0nvvbsghD7MCplp5_maKKE5Dy" src="https://github.com/user-attachments/assets/34ac48ac-4e35-4999-917b-ff6246c3b159" />
 
 
-* Adjustable Sink
+##### Adjustable Sink
  * A sink that changes its depth depending on what people are washing
  * People could make it deeper for large pots and smaller for small dishes.
  * It would have movable sections that can be adjusted by hand or their can be a button arrow and they can press on the arrow depending if they want there sink to go deep or higher.
 
 
-* Texture-Control Oven
+##### Texture-Control Oven
  * An oven that allows people to choose how crispy or soft different parts of the food should be.
  * It would have separate heat settings for the top, bottom, and middle of the food.
  * It would give people more control over how their food turns out.
