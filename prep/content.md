@@ -118,8 +118,8 @@ Topic: Cooking-How Technology is changing the Way people cook
 ## Part B: possible future technology
 
 * Instant Flavor Powder
- * A powder that changes the flavor of food when sprinkled on top.
- * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
+  * A powder that changes the flavor of food when sprinkled on top.
+   * One small amount could turn a plain dish into a sweet, spicy, or sour flavor.
  * It would allow people to experiment with different flavors.
 
 * Temperature-Changing Chocolate
