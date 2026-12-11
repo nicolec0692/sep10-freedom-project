@@ -142,6 +142,9 @@ Topic: Cooking-How Technology is changing the Way people cook
   * People could adjust each section separately.
   * It would help keep an entire meal ready to serve.
 
+<img width="1080" height="1080" alt="sLPAkjcNXjwt8j0hMk0nYeec5C6KQCXSBL1Fyu6FtYn0r5F_BQGsvvm5lPlK0M454MNV8y-n-MWJaHQ5tWhlhTb65T-ba7kYT9Etd62GD-6vIVOcXaRwH5yVYvAP4ToyYCkwiGmCXUYzDHqnNfJ3-A1S1mtJSuLvusgWEgK0nvvbsghD7MCplp5_maKKE5Dy" src="https://github.com/user-attachments/assets/34ac48ac-4e35-4999-917b-ff6246c3b159" />
+
+
 * Adjustable Sink
   * A sink that changes its depth depending on what people are washing
   * People could make it deeper for large pots and smaller for small dishes.
