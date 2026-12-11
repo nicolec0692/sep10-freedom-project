@@ -62,17 +62,15 @@ Topic: Cooking-How Technology is changing the Way people cook
 &#9675; 1. Smart Oven Technology
 -
 * 1st hardware I looked into was the [KitchenAid Intelligent Cooking Camera Oven](https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html)
-  * This smart oven can recognize certain foods placed in the oven like cookies, chicken, pizza etc.
-  * People can choose how they want certain foods cooked, such as softer or crispier.
-  * The oven has a touchscreen display that allows users to select cooking settings and check the cooking progress.
-  * Users can connect the oven to their phone to check on their food while they are away from the kitchen.
-  * This is a hardware and software product because it is touchscreen and it has a camera. There is a Kitchenaid app to help control.
-  * This app is available for IOS and Android.
-  * it can create a time-lapse video of the entire cooking time-lapse video with other people.
-  * Certain foods require a temperature probe to monitor their internal temperature.
-  * The oven can begin cooking certain recognized foods without preheating first.
-  * its camera features work with a 4.5-inch LCD touchscreen display.
-  * Users can share their cooking time-lapse videos with other people. 
+ * This smart oven can recognize certain foods placed in the oven like cookies, chicken, pizza etc.
+ * People can choose how they want certain foods cooked, such as softer or crispier.
+ * The oven has a touchscreen display that allows users to select cooking settings and check the cooking progress.
+ * Users can connect the oven to their phone to check on their food while they are away from the kitchen.
+ * This is a hardware and software product because it is touchscreen and it has a camera. There is a Kitchenaid app to help control.
+ * This app is available for IOS and Android.
+ * Certain foods require a temperature probe to monitor their internal temperature.
+ * The oven can begin cooking certain recognized foods without preheating first.
+ * its camera features work with a 4.5-inch LCD touchscreen display.
   
  
 * [Tovala Smart Oven](https://www.tovala.com/smart-ovens)
