@@ -45,8 +45,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
  &#9675; 3. Advanced Cooking Software
 
-* Crouton – Smart Recipe Organizer
- * Website: https://crouton.app/
+* Crouton – [Smart Recipe Organizer](https://crouton.app/)
  * Crouton is a digital cooking application that organizes recipes.
  * It can import recipes from websites.
  * It uses AI and image recognition technology to scan recipes from cookbook photographs.
@@ -80,8 +79,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Users can share their cooking time-lapse videos with other people. 
   
  
-* Tovala Smart Oven
-  * Website: https://www.tovala.com/smart-ovens
+* [Tovala Smart Oven](https://www.tovala.com/smart-ovens)
   * $299 but right now it is $69 for the Smart oven
   * $The Smart Oven Pro cost $349 but right now it is $119
   * The Tovala Smart Oven is a smart countertop oven that uses technology to make cooking easier and more convenient.
@@ -97,7 +95,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 &#9675; 2. Advanced Temperature-Control Appliances
 
-* DREO ChefMaker Combi Fryer
+*[DREO ChefMaker Combi Fryer](https://www.dreo.com/products/dreo-chefmaker-combi-fryer?srsltid=AY6E960DiUbcLkU5CgyKnjIEjV9G-Hc6zufnmFB7z864C1fWQeiwnPU2)
   * The DREO ChefMaker is a smart countertop cooking appliance.
   * It uses a special cooking probe to monitor food temperature.
   * It uses water atomization to help control moisture during cooking.
@@ -111,7 +109,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
  &#9675;3. Multifunctional Cooking Equipment
    
-* Thermomix TM7
+* [Thermomix TM7']((https://www.thermomix.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand&gad_source=1&gad_campaignid=20732231974&gbraid=0AAAAADJ08k9e4fNHs9XVQsbt_cux5Y0xl&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_OsnnsWR73wuWAoRO2zvblLDIiqteZ0RsSv8DOV55nmzZDftPUZpmBoCjxAQAvD_BwE))
   * Website: https://www.thermomix.com/
   * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
   * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
