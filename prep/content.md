@@ -18,7 +18,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 * [SideChef](https://www.sidechef.com/)
   * [App download](https://www.sidechef.com/download/)
-  * SideChef is a cooking app that helps people learn how to prepare meals through guided recipes and cooking instructions.
+ * SideChef is a cooking app that helps people learn how to prepare meals through guided recipes and cooking instructions.
  * Helps people learn to prepare meals through guided recipes
  * You can shop for ingredients in the app.
  * Provides thousands of recipes with step-by-step directions.
@@ -30,13 +30,13 @@ Topic: Cooking-How Technology is changing the Way people cook
    
 ##### Software
 * My first app that l found was [Samsung food](https://www.samsungfood.com/).
-  * Provides recipes for any kind of baking, desserts, breakfast, and dinner.
-  * Share information about cooking methods, and ingredients.
-  * This helps people organize what they want to cook during the week.
-  * The app provides nutrition information for many recipes.
-  * People can save up to three meal plans with the free version.
-  * Users can save up to three meal plans with the free version.
-  * Samsung food is available on Android, IOS, Galaxy devices and the web.
+ * Provides recipes for any kind of baking, desserts, breakfast, and dinner.
+ * Share information about cooking methods, and ingredients.
+ * This helps people organize what they want to cook during the week.
+ * The app provides nutrition information for many recipes.
+ * People can save up to three meal plans with the free version.
+ * Users can save up to three meal plans with the free version.
+ * Samsung food is available on Android, IOS, Galaxy devices and the web.
   
  
  ![](plan-cook.png) 
