@@ -22,7 +22,6 @@ Topic: Cooking-How Technology is changing the Way people cook
  * Helps people learn to prepare meals through guided recipes
  * You can shop for ingredients in the app.
  * Provides thousands of recipes with step-by-step directions.
- * It includes built-in timers to help users keep track of cooking times.
  * Users can filter recipes by dietary preferences, ingredients, cuisine, and cooking time.
  * The app includes guided cooking with pictures that show users what to do at each step.
 
@@ -49,7 +48,6 @@ Topic: Cooking-How Technology is changing the Way people cook
  * It uses AI and image recognition technology to scan recipes from cookbook photographs.
  * It provides step-by-step cooking instructions.
  * It has a hands-free cooking mode that allows users to move between instructions without touching their device.
- * It automatically detects cooking times in recipes and creates timers.
  * It creates grocery lists from saved recipes.
  * It can connect to compatible Bluetooth kitchen scales and temperature probes.
 
@@ -66,10 +64,8 @@ Topic: Cooking-How Technology is changing the Way people cook
  * People can choose how they want certain foods cooked, such as softer or crispier.
  * The oven has a touchscreen display that allows users to select cooking settings and check the cooking progress.
  * Users can connect the oven to their phone to check on their food while they are away from the kitchen.
- * This is a hardware and software product because it is touchscreen and it has a camera. There is a Kitchenaid app to help control.
  * This app is available for IOS and Android.
  * Certain foods require a temperature probe to monitor their internal temperature.
- * The oven can begin cooking certain recognized foods without preheating first.
  * its camera features work with a 4.5-inch LCD touchscreen display.
   
  
@@ -100,7 +96,6 @@ Topic: Cooking-How Technology is changing the Way people cook
  * Website: https://www.thermomix.com/
  * Combines more than 20 kitchen functions into one machine, including chopping, mixing, blending, and cooking.
  * Has a large 10-inch touchscreen that displays recipes and cooking instructions.
- * Uses the Cookidoo platform, which provides access to more than 100,000 recipes.
  * Uses temperature sensors to help control heat while cooking.
  * Has a powerful motor that can chop, grind, mix, and knead ingredients.
  * Allows users to prepare multiple parts of a meal at the same time using its multi-layer cooking system.
