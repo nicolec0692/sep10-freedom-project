@@ -51,8 +51,6 @@ Topic: Cooking-How Technology is changing the Way people cook
  * It has a hands-free cooking mode that allows users to move between instructions without touching their device.
  * It automatically detects cooking times in recipes and creates timers.
  * It creates grocery lists from saved recipes.
- * It allows users to plan meals for the week.
- * It can sync recipes between supported Apple devices.
  * It can connect to compatible Bluetooth kitchen scales and temperature probes.
 
 
