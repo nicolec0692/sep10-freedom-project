@@ -66,8 +66,7 @@ Topic: Cooking-How Technology is changing the Way people cook
 
 &#9675; 1. Smart Oven Technology
 -
-* 1st hardware I looked into was the KitchenAid Intelligent Cooking Camera Oven
-  * Website: https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html
+* 1st hardware I looked into was the [KitchenAid Intelligent Cooking Camera Oven](https://www.kitchenaid.com/major-appliances/wall-ovens/oven-cooking-camera.html)
   * This smart oven can recognize certain foods placed in the oven like cookies, chicken, pizza etc.
   * People can choose how they want certain foods cooked, such as softer or crispier.
   * The oven has a touchscreen display that allows users to select cooking settings and check the cooking progress.
