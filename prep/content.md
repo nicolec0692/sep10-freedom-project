@@ -41,7 +41,7 @@ Topic: Cooking-How Technology is changing the Way people cook
   * Samsung food is available on Android, IOS, Galaxy devices and the web.
   
  
- ![](plan-cook.png)
+ ![](plan-cook.png) 
 
  &#9675; 3. Advanced Cooking Software
 
