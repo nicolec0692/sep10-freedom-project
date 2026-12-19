@@ -1,7 +1,7 @@
 # Entry 3
 ##### 12/16/26
 
-### Context
+## Context
 
 Since my last blog entry, I have been working on Part B of my cooking technology project. For this part, I had to brainstorm possible future technologies that could improve cooking and make everyday kitchen activities easier. Instead of researching inventions that already exist, I wanted to use my imagination to come up with new ideas that could solve common problems people experience in the kitchen. I started thinking about different situations that happen when people cook, prepare food, wash dishes, and serve meals. I wanted my inventions to have different purposes instead of all doing the same thing. I also wanted to make sure that each idea had a reason behind it and could actually be useful to someone in the future.
 
